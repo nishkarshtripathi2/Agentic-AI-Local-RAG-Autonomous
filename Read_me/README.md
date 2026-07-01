@@ -1,12 +1,29 @@
-# Autonomous Multi-Agent Local RAG System
+# Agentic-AI-Local-RAG-Autonomous 🤖🔒
 
-An advanced Agentic AI architecture powered by CrewAI and Google Gemini LLM to execute local document ingestion and dynamic synthesis.
+An autonomous, lightweight, and production-ready **Retrieval-Augmented Generation (RAG)** pipeline designed to safely extract enterprise insights from unstructured local knowledge bases and synthesize structured technical intelligence reports using the **Google Gemini 2.5 Pro/Flash** ecosystem.
 
-## 🚀 Architectural Execution Flow
-1. **RAG Extraction Agent:** Scans internal repositories and directories using systemic file tools to extract factual reference context.
-2. **Synthesis Agent:** Receives the extracted context vector data to generate comprehensive markdown analysis outputs without external network dependencies.
+This architecture completely bypasses heavy orchestration frameworks, significantly reducing memory overhead, latency clashing, and pipeline complexity while implementing industry-standard security boundaries.
 
-## 🛠️ Infrastructure Stack
-- **Framework Ecosystem:** CrewAI & LangChain
-- **Intelligence Model Engine:** Google Gemini 1.5 Flash API
-- **Execution Strategy:** Sequential Multi-Agent Task Orchestration
+---
+
+## 🛠️ Tech Stack & Architecture
+
+* **Language & Runtime:** Python 3.10+ / 3.14 (Optimized Workspace)
+* **LLM Core Engine:** Google Gemini (`gemini-2.5-flash`) via LangChain Interface
+* **Orchestration & Data Flow:** Native programmatic File System Extraction
+* **Security Framework:** Isolated Environment Configuration (`python-dotenv`)
+
+---
+
+## 📂 Repository Structure
+
+```text
+Agentic-AI-RAG-Project/
+│
+├── knowledge_base/
+│   └── company_info.txt      # Target internal data structure (Shop-Easy Platform)
+│
+├── .env                      # LOCAL ONLY (Secure credentials storage - Git Ignored)
+├── .gitignore                # Production security manifest rules
+├── rag_agent_project.py      # Core execution script & analytical engine
+└── README.md                 # Project documentation layout
