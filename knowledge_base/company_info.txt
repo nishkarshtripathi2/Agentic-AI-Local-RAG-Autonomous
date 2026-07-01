@@ -1,0 +1,43 @@
+======================================================================
+SHOP-EASY E-COMMERCE PLATFORM - TECHNICAL DOCUMENTATION
+Document Type: Internal Knowledge Base
+======================================================================
+
+## 1. ABOUT THE COMPANY
+Shop-Easy is an online e-commerce platform where users can browse products, add items to a cart, and make secure payments.
+
+---
+
+## 2. TECH STACK & SYSTEM COMPONENTS
+Our platform is divided into three main components:
+
+*   **Frontend Website:** Built using React.js. It handles the user interface and product displays.
+*   **Backend API Service:** Built using Python (FastAPI). It handles all the business logic, user accounts, and product searches.
+*   **Database:** PostgreSQL is used to store user profiles, product catalogs, and order history.
+*   **Payment Gateway:** Integrated with Stripe API to process credit card transactions safely.
+
+---
+
+## 3. REFUND & RETURN POLICY (BUSINESS RULES)
+*   **Return Window:** Customers can return any product within 30 days of delivery.
+*   **Refund Mode:** Once the returned item is verified at the warehouse, the refund is credited back to the original payment method within 5 to 7 working days.
+*   **Non-Returnable Items:** Electronic items (like smartphones and laptops) cannot be returned once the box seal is broken, unless they arrive damaged.
+
+---
+
+## 4. HOW TO RUN THE PROJECT LOCALLY (FOR DEVELOPERS)
+Follow these 3 simple steps to set up the backend on your local machine:
+
+1.  **Install Dependencies:** Run `pip install -r requirements.txt` in your terminal.
+2.  **Setup Database:** Run the command `python manage.py migrate` to create tables.
+3.  **Start the Server:** Run `uvicorn main:app --reload` to start the backend at http://localhost:8000.
+
+---
+
+## 5. RECENT BUG & SOLUTION (JUNE 2026)
+*   **Problem:** Users were getting a "500 Internal Server Error" during checkout when using discount codes.
+*   **Fix:** The backend team found that the database column for `discount_amount` was not accepting null values. It was fixed by updating the column to allow optional/null values.
+
+======================================================================
+[END OF DOCUMENT]
+======================================================================
